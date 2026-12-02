@@ -2,7 +2,7 @@
 import serial # imports serial library
 import time # imports time library
 
-def sendToArduino(data):
+def sendtoarduino(data):
     if __name__ == '__main__':
         ser = serial.Serial('/dev/ttyACM0', 9600, timeout=1) # initializes serial communication
         ser.reset_input_buffer() # flushes bytes
