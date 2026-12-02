@@ -29,8 +29,8 @@ def lowCycle():
 
 rPi.set_mode(17, pigpio.INPUT)
 
-pi.callback(17, pigpio.RISING_EDGE, highCycle)
-pi.callback(17, pigpio.FALLING_EDGE, lowCycle)
+rPi.callback(17, pigpio.RISING_EDGE, highCycle)
+rPi.callback(17, pigpio.FALLING_EDGE, lowCycle)
 
 while 1:
 	if not firstPulse:
